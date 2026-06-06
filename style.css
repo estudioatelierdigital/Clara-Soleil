@@ -1,0 +1,1454 @@
+/* ===================================== */
+/* VARIABLES */
+/* ===================================== */
+
+:root{
+
+    --turquesa-dark:#005954;
+    --turquesa-main:#338B85;
+    --turquesa-soft:#5DC1B9;
+    --turquesa-light:#9CE0DB;
+    --turquesa-pastel:#D5FFFF;
+
+    --silver:#C0C0C0;
+    --silver-light:#ECECEC;
+
+    --text-dark:#2D4F4B;
+    --paper:#F8FFFF;
+
+}
+
+/* ===================================== */
+/* RESET */
+/* ===================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* ===================================== */
+/* BODY */
+/* ===================================== */
+
+body{
+
+    background:var(--turquesa-pastel);
+
+    overflow-x:hidden;
+
+    font-family:'Cormorant Garamond', serif;
+
+    color:var(--text-dark);
+
+}
+
+/* ===================================== */
+/* CONTENEDOR */
+/* ===================================== */
+
+.invitation-container{
+
+    position:relative;
+
+    width:100%;
+
+    max-width:500px;
+
+    margin:auto;
+
+    overflow:hidden;
+
+    background:var(--paper);
+
+    box-shadow:
+    0 0 40px rgba(0,0,0,.12);
+
+}
+
+/* ===================================== */
+/* BLOQUES PAPEL */
+/* ===================================== */
+
+.paper-block{
+
+    margin-top:-100px;
+
+    position:relative;
+
+    width:100%;
+
+    overflow:visible;
+
+    z-index:100;
+
+}
+
+/* ===================================== */
+/* PAPEL */
+/* ===================================== */
+
+.paper-img{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    z-index:5;
+
+    pointer-events:none;
+
+}
+
+/* ===================================== */
+/* CONTENIDO */
+/* ===================================== */
+
+.paper-content{
+
+    position:relative;
+
+    z-index:20;
+
+    width:100%;
+
+    height:100%;
+
+    padding:150px 60px;
+
+}
+
+/* ===================================== */
+/* HERO */
+/* ===================================== */
+
+.hero-content{
+
+    text-align:center;
+
+    padding-top:160px;
+
+}
+
+/* ===================================== */
+/* FLORES */
+/* ===================================== */
+
+.flower{
+
+    position:absolute;
+
+    z-index:10;
+
+    pointer-events:none;
+
+    opacity:.95;
+
+}
+
+.flower-top-left{
+
+    width:450px;
+
+    top:100px;
+
+    left:-30px;
+
+    filter:
+    drop-shadow(
+    0 0 20px
+    rgba(51,139,133,.20));
+
+}
+
+/* ===================================== */
+/* FRASE */
+/* ===================================== */
+
+.quote{
+
+    font-size:1.25rem;
+
+    font-style:italic;
+
+    line-height:1.9;
+
+    margin-bottom:55px;
+
+    color:var(--text-dark);
+
+    padding:0 10px;
+
+}
+
+/* ===================================== */
+/* SUBTITULO */
+/* ===================================== */
+
+.subtitle{
+
+    font-size:2rem;
+
+    letter-spacing:5px;
+
+    margin-bottom:20px;
+
+    color:var(--turquesa-main);
+
+}
+
+/* ===================================== */
+/* NOMBRE */
+/* ===================================== */
+
+.main-name{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:5.3rem;
+
+    line-height:1.25;
+
+    padding:8px 0 12px;
+
+    color:var(--turquesa-main);
+
+}
+
+/* ===================================== */
+/* APELLIDOS */
+/* ===================================== */
+
+.lastname{
+
+    margin-top:15px;
+
+    font-size:1.5rem;
+
+    letter-spacing:6px;
+
+    margin-bottom:55px;
+
+    color:var(--text-dark);
+
+}
+
+/* ===================================== */
+/* PADRES */
+/* ===================================== */
+
+.parents p{
+
+    font-size:1.1rem;
+
+    color:var(--text-dark);
+
+    font-style:italic;
+
+    margin-bottom:15px;
+
+}
+
+.parents h4{
+
+    font-size:1.8rem;
+
+    font-weight:600;
+
+    color:var(--turquesa-dark);
+
+    letter-spacing:1px;
+
+    margin-top:5px;
+
+}
+
+.parents span{
+
+    display:block;
+
+    margin:10px 0;
+
+    font-size:1.8rem;
+
+    color:var(--turquesa-main);
+
+}
+
+/* ===================================== */
+/* FECHA */
+/* ===================================== */
+
+.date-section{
+
+    margin-top:60px;
+
+    margin-bottom:100px;
+
+}
+
+.month{
+
+    display:block;
+
+    font-size:1.2rem;
+
+    letter-spacing:5px;
+
+    color:var(--turquesa-dark);
+
+}
+
+.date-circle{
+
+    width:140px;
+
+    height:140px;
+
+    margin:25px auto;
+
+    border-radius:50%;
+
+    border:2px solid
+    var(--turquesa-main);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:4rem;
+
+    color:var(--turquesa-dark);
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(6px);
+
+    box-shadow:
+    0 0 25px
+    rgba(51,139,133,.15);
+
+}
+
+.day{
+
+    display:block;
+
+    letter-spacing:5px;
+
+    font-size:1.1rem;
+
+    color:var(--turquesa-dark);
+
+}
+
+/* ===================================== */
+/* BOTONES */
+/* ===================================== */
+
+.music-btn,
+.location-btn,
+.rsvp-btn{
+
+    margin-top:50px;
+
+    border:none;
+
+    padding:16px 35px;
+
+    border-radius:40px;
+
+    background:
+    linear-gradient(
+    135deg,
+    var(--turquesa-main),
+    var(--turquesa-soft)
+    );
+
+    color:white;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    text-decoration:none;
+
+    display:inline-block;
+
+    transition:.35s;
+
+    box-shadow:
+    0 10px 25px
+    rgba(51,139,133,.25);
+
+}
+
+.music-btn:hover,
+.location-btn:hover,
+.rsvp-btn:hover{
+
+    transform:
+    translateY(-4px);
+
+}
+
+.music-btn-float{
+
+    position:fixed !important;
+
+    bottom:20px !important;
+
+    right:20px !important;
+
+    width:60px !important;
+
+    height:60px !important;
+
+    border-radius:50% !important;
+
+    border:none !important;
+
+    display:flex !important;
+
+    justify-content:center !important;
+
+    align-items:center !important;
+
+    background:
+    var(--turquesa-main) !important;
+
+    color:white !important;
+
+    z-index:999999 !important;
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,.25);
+
+}
+
+/* ===================================== */
+/* FOTOS */
+/* ===================================== */
+
+.photo-section{
+
+    position:relative;
+
+    width:100%;
+
+    height:650px;
+
+    margin-top:-200px;
+
+    margin-bottom:-260px;
+
+    overflow:hidden;
+
+    z-index:1;
+
+}
+
+.photo-section img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    object-position:center;
+
+    display:block;
+
+}
+
+.photo-hero{
+
+    object-position:center top !important;
+
+    transform:scale(1.08);
+
+}
+
+
+.photo-last{
+
+    object-fit:cover;
+
+    object-position:center center;
+
+    transform:scale(1.08);
+
+}
+
+/* ===================================== */
+/* TITULOS */
+/* ===================================== */
+
+.section-title{
+
+    text-align:center;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:3.5rem;
+
+    margin-bottom:50px;
+
+    color:var(--turquesa-main);
+
+}
+
+/* ===================================== */
+/* COUNTDOWN */
+/* ===================================== */
+
+.countdown-wrapper{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:15px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:90px;
+
+}
+
+.count-box{
+
+    width:95px;
+
+    height:95px;
+
+    border-radius:25px;
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid
+    rgba(255,255,255,.35);
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.count-box span{
+
+    font-size:2.2rem;
+
+    color:var(--turquesa-dark);
+
+    font-weight:bold;
+
+}
+
+.count-box p{
+
+    margin-top:5px;
+
+    font-size:1rem;
+
+}
+
+/* ===================================== */
+/* CEREMONIA Y RECEPCIÓN */
+/* ===================================== */
+
+.reception-content{
+
+    text-align:center;
+
+    margin-bottom:80px;
+
+}
+
+.salon-name{
+
+    font-size:2.4rem;
+
+    color:var(--turquesa-main);
+
+    margin-bottom:10px;
+
+}
+
+.salon-subtitle{
+
+    font-size:1.2rem;
+
+    color:var(--text-dark);
+
+    line-height:1.6;
+
+}
+
+.reception-time{
+
+    margin-top:35px;
+
+    font-size:2rem;
+
+    color:var(--turquesa-dark);
+
+    font-weight:600;
+
+}
+
+/* ===================================== */
+/* TIMELINE */
+/* ===================================== */
+
+.timeline-block{
+
+    padding-bottom:120px;
+
+}
+
+.timeline-wrapper{
+
+    position:relative;
+
+    width:100%;
+
+    margin-top:60px;
+
+    padding-left:60px;
+
+}
+
+/* ===================================== */
+/* LÍNEA BASE */
+/* ===================================== */
+
+.timeline-line{
+
+    position:absolute;
+
+    top:0;
+
+    left:22px;
+
+    width:4px;
+
+    height:100%;
+
+    background:var(--turquesa-light);
+
+    border-radius:20px;
+
+}
+
+/* ===================================== */
+/* PROGRESO */
+/* ===================================== */
+
+.timeline-progress{
+
+    position:absolute;
+
+    top:0;
+
+    left:22px;
+
+    width:4px;
+
+    height:0%;
+
+    background:
+    linear-gradient(
+        to bottom,
+        var(--turquesa-soft),
+        var(--turquesa-dark)
+    );
+
+    border-radius:20px;
+
+    transition:height .15s linear;
+
+    box-shadow:
+    0 0 15px rgba(51,139,133,.35);
+
+}
+
+/* ===================================== */
+/* ITEM */
+/* ===================================== */
+
+.timeline-item{
+
+    position:relative;
+
+    margin-bottom:70px;
+
+    opacity:.25;
+
+    transform:translateY(50px);
+
+    transition:
+    transform .8s ease,
+    opacity .8s ease;
+
+}
+
+.timeline-item.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ===================================== */
+/* DOT */
+/* ===================================== */
+
+.timeline-dot{
+
+    position:absolute;
+
+    left:-43px;
+
+    top:10px;
+
+    width:24px;
+
+    height:24px;
+
+    border-radius:50%;
+
+    background:white;
+
+    border:4px solid var(--turquesa-main);
+
+    z-index:5;
+
+    transition:.4s;
+
+}
+
+.timeline-item.active .timeline-dot{
+
+    background:var(--turquesa-main);
+
+    transform:scale(1.2);
+
+    box-shadow:
+    0 0 18px rgba(51,139,133,.40);
+
+}
+
+/* ===================================== */
+/* HORA */
+/* ===================================== */
+
+.timeline-hour{
+
+    font-size:1rem;
+
+    letter-spacing:2px;
+
+    color:var(--turquesa-dark);
+
+    font-weight:bold;
+
+}
+
+/* ===================================== */
+/* CONTENIDO */
+/* ===================================== */
+
+.timeline-content{
+
+    padding-bottom:5px;
+
+}
+
+.timeline-content h3{
+
+    margin-top:10px;
+
+    font-size:1.8rem;
+
+    font-weight:500;
+
+    line-height:1.4;
+
+    color:var(--text-dark);
+
+}
+
+/* ===================================== */
+/* ICONOS */
+/* ===================================== */
+
+.timeline-icon{
+
+    margin-right:12px;
+
+    color:var(--turquesa-main);
+
+    font-size:1.2rem;
+
+}
+
+/* ===================================== */
+/* EFECTO HOVER OPCIONAL */
+/* ===================================== */
+
+.timeline-item:hover .timeline-dot{
+
+    transform:scale(1.25);
+
+}
+
+.timeline-item:hover .timeline-icon{
+
+    color:var(--turquesa-dark);
+
+}
+
+/* ===================================== */
+/* TRANSICIÓN SUAVE */
+/* ===================================== */
+
+.timeline-item,
+.timeline-dot,
+.timeline-icon{
+
+    transition:all .4s ease;
+
+}
+
+/* ===================================== */
+/* BLOQUE CEREMONIA */
+/* ===================================== */
+
+.ceremony-card{
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(8px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    margin-bottom:70px;
+
+    box-shadow:
+    0 10px 25px rgba(51,139,133,.08);
+
+}
+
+/* ===================================== */
+/* BLOQUE RECEPCIÓN */
+/* ===================================== */
+
+.reception-card{
+
+    background:
+    rgba(255,255,255,.45);
+
+    backdrop-filter:blur(8px);
+
+    border-radius:25px;
+
+    padding:30px;
+
+    box-shadow:
+    0 10px 25px rgba(51,139,133,.08);
+
+}
+
+/* ===================================== */
+/* SEPARACIÓN */
+/* ===================================== */
+
+.section-spacing{
+
+    margin-top:90px;
+
+    margin-bottom:90px;
+
+}
+
+/* ===================================== */
+/* DRESS CODE */
+/* ===================================== */
+
+.dress-code-icon{
+
+    display:block !important;
+
+    width:100%;
+
+    text-align:center !important;
+
+    font-size:3.5rem;
+
+    color:var(--turquesa-main);
+
+    opacity:.9;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+.dresscode-style{
+
+    text-align:center;
+
+    font-size:2.4rem;
+
+    color:var(--turquesa-main);
+
+}
+
+.dresscode-text{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+    line-height:1.7;
+
+    color:var(--text-dark);
+
+}
+
+/* ===================================== */
+/* PALETA */
+/* ===================================== */
+
+.color-palette{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:25px;
+
+    margin-top:40px;
+
+}
+
+.color-item{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.color-circle{
+
+    width:55px;
+
+    height:55px;
+
+    border-radius:50%;
+
+    border:2px solid rgba(0,0,0,.08);
+
+    box-shadow:
+    0 4px 12px rgba(0,0,0,.08);
+
+}
+
+.plata{
+
+    background:#C0C0C0;
+
+}
+
+/* ===================================== */
+/* REGALOS */
+/* ===================================== */
+
+.gift-section{
+
+    margin-top:100px;
+
+    text-align:center;
+
+}
+
+.gift-icon{
+
+    display:block !important;
+
+    width:100%;
+
+    text-align:center !important;
+
+    font-size:3.5rem;
+
+    color:var(--turquesa-main);
+
+    opacity:.9;
+
+    margin-bottom:20px;
+
+    margin-top:40px;
+
+}
+
+.gift-text{
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+
+    color:var(--text-dark);
+
+}
+
+.gift-title{
+
+    margin-top:35px;
+
+    font-size:2.5rem;
+
+    color:var(--turquesa-main);
+
+}
+
+.gift-brands{
+
+    margin-top:15px;
+
+    font-size:1.2rem;
+
+    color:var(--text-dark);
+
+}
+
+/* ===================================== */
+/* RSVP */
+/* ===================================== */
+
+.rsvp-section{
+
+    margin-top:100px;
+
+    text-align:center;
+
+}
+
+.rsvp-text{
+
+    font-size:1.3rem;
+
+    line-height:1.8;
+
+    color:var(--text-dark);
+
+}
+
+/* ===================================== */
+/* TEXTO FINAL */
+/* ===================================== */
+
+.final-text{
+
+    margin-top:80px;
+
+    text-align:center;
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:4.5rem;
+
+    color:var(--turquesa-main);
+
+}
+
+/* ===================================== */
+/* FADE IN */
+/* ===================================== */
+
+.fade-in{
+
+    opacity:0;
+
+    transform:translateY(40px);
+
+    transition:all 1s ease;
+
+}
+
+.fade-in.visible{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+
+/* ===================================== */
+/* FOTO + PAPEL */
+/* ===================================== */
+
+.photo-section + .paper-block .paper-content{
+
+    padding-top:240px;
+
+}
+
+/* ===================================== */
+/* EFECTO CRISTAL */
+/* ===================================== */
+
+.glass-card{
+
+    background:
+    rgba(255,255,255,.35);
+
+    backdrop-filter:blur(12px);
+
+    border:
+    1px solid rgba(255,255,255,.3);
+
+    border-radius:25px;
+
+}
+
+/* ===================================== */
+/* SOMBRAS SUAVES */
+/* ===================================== */
+
+.soft-shadow{
+
+    box-shadow:
+    0 10px 25px
+    rgba(51,139,133,.10);
+
+}
+
+/* ===================================== */
+/* RESPONSIVE */
+/* ===================================== */
+
+@media(max-width:600px){
+
+    .paper-content{
+
+        padding:200px 28px;
+
+    }
+
+    .flower-top-left{
+
+        width:450px;
+
+        top:80px;
+
+        left:-60px;
+
+    }
+
+    .main-name{
+
+        font-size:4.3rem;
+
+    }
+
+    .lastname{
+
+        font-size:1.2rem;
+
+        letter-spacing:4px;
+
+    }
+
+    .photo-section{
+
+        height:500px;
+
+    }
+
+    .section-title{
+
+        font-size:2.8rem;
+
+    }
+
+    .salon-name{
+
+        font-size:2rem;
+
+    }
+
+    .count-box{
+
+        width:80px;
+
+        height:80px;
+
+    }
+
+    .count-box span{
+
+        font-size:1.8rem;
+
+    }
+
+    .timeline-content h3{
+
+        font-size:1.4rem;
+
+    }
+
+    .timeline-hour{
+
+        font-size:.9rem;
+
+    }
+
+    .dresscode-style{
+
+        font-size:2rem;
+
+    }
+
+    .gift-title{
+
+        font-size:2rem;
+
+    }
+
+    .final-text{
+
+        font-size:3.6rem;
+
+    }
+
+}
+
+/* ===================================== */
+/* MÓVILES PEQUEÑOS */
+/* ===================================== */
+
+@media(max-width:400px){
+
+    .main-name{
+
+        font-size:3.8rem;
+
+    }
+
+    .section-title{
+
+        font-size:2.4rem;
+
+    }
+
+    .count-box{
+
+        width:72px;
+
+        height:72px;
+
+    }
+
+    .count-box span{
+
+        font-size:1.5rem;
+
+    }
+
+}
+
+/* ===================================== */
+/* MARCA */
+/* ===================================== */
+
+.brand-section{
+
+    margin-top:80px;
+
+    text-align:center;
+
+    padding-bottom:30px;
+
+}
+
+.brand-divider{
+
+    width:120px;
+
+    height:1px;
+
+    background:rgba(93,193,185,.4);
+
+    margin:0 auto 35px;
+
+}
+
+.brand-created{
+
+    font-size:.95rem;
+
+    letter-spacing:2px;
+
+    color:#7a7a7a;
+
+    margin-bottom:10px;
+
+}
+
+.brand-name{
+
+    font-size:2rem;
+
+    color:var(--turquesa-main);
+
+    letter-spacing:4px;
+
+    margin-bottom:20px;
+
+}
+
+.brand-text{
+
+    max-width:320px;
+
+    margin:0 auto;
+
+    line-height:1.8;
+
+    font-size:1rem;
+
+    color:#6b6b6b;
+
+}
+
+.brand-social{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    margin-top:30px;
+
+}
+
+.brand-social a{
+
+    width:52px;
+
+    height:52px;
+
+    border-radius:50%;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-decoration:none;
+
+    background:rgba(93,193,185,.15);
+
+    color:var(--turquesa-dark);
+
+    font-size:1.3rem;
+
+    transition:.3s;
+
+}
+
+.brand-social a:hover{
+
+    transform:translateY(-4px);
+
+    background:rgba(93,193,185,.3);
+
+}
+
+.brand-contact-btn{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:14px 28px;
+
+    border-radius:40px;
+
+    text-decoration:none;
+
+    background:var(--turquesa-main);
+
+    color:white;
+
+    font-size:.95rem;
+
+    letter-spacing:1px;
+
+    transition:.3s;
+
+    box-shadow:0 8px 20px rgba(93,193,185,.25);
+
+}
+
+.brand-contact-btn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+.brand-logo{
+
+    width:110px;
+
+    height:auto;
+
+    display:block;
+
+    margin:0 auto 25px;
+
+    opacity:.95;
+
+}
